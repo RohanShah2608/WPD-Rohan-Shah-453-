@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<h1>Book Your Tickets 🎟</h1>
+
+<form onsubmit="calculateBill(); return false;">
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="email" id="email"><br><br>
+    Mobile: <input type="text" id="mobile"><br><br>
+    Tickets: <input type="number" id="tickets"><br><br>
+    Visit Date: <input type="date" id="date"><br><br>
+
+    <button type="submit">Calculate Bill</button>
+</form>
+
+<h2 id="output"></h2>
+
+</body>
+</html>
